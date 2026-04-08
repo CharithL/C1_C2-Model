@@ -1,0 +1,1242 @@
+{
+  "L1_S30": {
+    "c1c2": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "uniform": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "llm": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ]
+  },
+  "L1_S50": {
+    "c1c2": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "uniform": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "llm": [
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ]
+  },
+  "L1_S100": {
+    "c1c2": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "uniform": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "llm": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ]
+  },
+  "L1_S200": {
+    "c1c2": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "uniform": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 1.0,
+        "causal_acc": 1.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "llm": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 0.0,
+        "negative_acc": 1.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ]
+  },
+  "L1_S500": {
+    "c1c2": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "uniform": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ],
+    "llm": [
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      },
+      {
+        "positive_acc": 1.0,
+        "negative_acc": 0.0,
+        "causal_acc": 0.0,
+        "positive_n": 1,
+        "negative_n": 1,
+        "causal_n": 1
+      }
+    ]
+  }
+}

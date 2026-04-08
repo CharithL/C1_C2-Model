@@ -1,0 +1,160 @@
+{
+  "1": {
+    "c1c2": [
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      }
+    ],
+    "uniform": [
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      }
+    ],
+    "llm": [
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 0.0,
+        "beats_correlation": 0.0,
+        "num_tests": 1
+      },
+      {
+        "causal_accuracy": 1.0,
+        "beats_correlation": 1.0,
+        "num_tests": 1
+      }
+    ]
+  }
+}

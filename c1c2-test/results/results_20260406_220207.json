@@ -1,0 +1,180 @@
+{
+  "1": {
+    "c1c2": [
+      {
+        "accuracy": 0.75,
+        "calibration": 0.75,
+        "confident_accuracy": 0.75,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 0.625,
+        "calibration": 0.625,
+        "confident_accuracy": 0.625,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 0.625,
+        "calibration": 0.625,
+        "confident_accuracy": 0.625,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      }
+    ],
+    "uniform": [
+      {
+        "accuracy": 0.75,
+        "calibration": 0.75,
+        "confident_accuracy": 0.75,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 0.625,
+        "calibration": 0.625,
+        "confident_accuracy": 0.625,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 0.625,
+        "calibration": 0.625,
+        "confident_accuracy": 0.625,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      }
+    ],
+    "llm": [
+      {
+        "accuracy": 0.75,
+        "calibration": 0.75,
+        "confident_accuracy": 0.75,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 0.75,
+        "calibration": 0.75,
+        "confident_accuracy": 0.75,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": null,
+        "total_queries": 8,
+        "confound_queries": 0
+      }
+    ]
+  },
+  "3": {
+    "c1c2": [
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      }
+    ],
+    "uniform": [
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      }
+    ],
+    "llm": [
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      },
+      {
+        "accuracy": 0.7857142857142857,
+        "calibration": 0.7857142857142857,
+        "confident_accuracy": 0.7857142857142857,
+        "uncertain_accuracy": 0.0,
+        "confound_accuracy": 1.0,
+        "total_queries": 14,
+        "confound_queries": 6
+      }
+    ]
+  }
+}

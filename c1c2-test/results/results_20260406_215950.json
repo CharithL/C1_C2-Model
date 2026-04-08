@@ -1,0 +1,341 @@
+{
+  "1": {
+    "c1c2": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "uniform": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "llm": [
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      }
+    ]
+  },
+  "2": {
+    "c1c2": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "uniform": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "llm": [
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      }
+    ]
+  },
+  "3": {
+    "c1c2": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "uniform": [
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 1.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 0.0,
+        "total_queries": 50
+      }
+    ],
+    "llm": [
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      },
+      {
+        "accuracy": 1.0,
+        "calibration": 0.0,
+        "confident_accuracy": 1.0,
+        "uncertain_accuracy": 1.0,
+        "total_queries": 50
+      }
+    ]
+  }
+}

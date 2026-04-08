@@ -1,0 +1,350 @@
+{
+  "steps": 2000,
+  "llm_calls": 49,
+  "expansions": [
+    {
+      "type": "sequential",
+      "reason": "The significant p-value for 'Kruskal by PREVIOUS action' indicates that errors depend on the immediately preceding action, requiring memory of the last step."
+    },
+    {
+      "type": "context",
+      "reason": "The error depends on the current cell (Kruskal by CURRENT cell fired), suggesting the state of other cells matters, which is best captured by context memory."
+    }
+  ],
+  "active_representations": [
+    "single",
+    "sequential",
+    "context"
+  ],
+  "hypotheses_generated": 0,
+  "hypotheses_tested": 0,
+  "total_errors_recorded": 2000,
+  "final_error_rate": 0.0065,
+  "episodic_memory_size": 2000,
+  "rule_fire_count": 38,
+  "rule_fire_by_desc": {
+    "cell 1 turned green": 38
+  },
+  "llm_expansion_responses": [
+    {
+      "step": 49,
+      "raw": {
+        "type": "none",
+        "reason": "The specific statistical tests for sequential, context, or spatial dependencies all returned p-values suggesting randomness, indicating no clear structural memory deficit."
+      },
+      "accepted": false
+    },
+    {
+      "step": 99,
+      "raw": {
+        "type": "sequential",
+        "reason": "The significant p-value for 'Kruskal by PREVIOUS action' indicates that errors depend on the immediately preceding action, requiring memory of the last step."
+      },
+      "accepted": true
+    },
+    {
+      "step": 149,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 199,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 249,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 299,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 349,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 399,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 449,
+      "raw": {
+        "raw": "{\"type\": \"context\", \"reason\":",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 499,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 549,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 599,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 649,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 699,
+      "raw": {
+        "raw": "{\"type\": \"context\", \"reason\": \"The error depends",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 749,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 799,
+      "raw": {
+        "type": "context",
+        "reason": "The error depends on the current cell (Kruskal by CURRENT cell fired), suggesting the state of other cells matters, which is best captured by context memory."
+      },
+      "accepted": true
+    },
+    {
+      "step": 849,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 899,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 949,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 999,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1049,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1099,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1149,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1199,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1249,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1299,
+      "raw": {
+        "type": "sequential",
+        "reason": "The Kruskal test on the previous action fired significantly (p=0.0000), indicating that errors depend on the action taken in the preceding step."
+      },
+      "accepted": true
+    },
+    {
+      "step": 1349,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1399,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1449,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1499,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1549,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1599,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1649,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1699,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1749,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1799,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1849,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1899,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1949,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 1999,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    }
+  ]
+}

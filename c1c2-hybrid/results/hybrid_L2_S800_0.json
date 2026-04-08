@@ -1,0 +1,51 @@
+{
+  "steps": 800,
+  "llm_calls": 8,
+  "expansions": [],
+  "active_representations": [
+    "single"
+  ],
+  "hypotheses_generated": 0,
+  "hypotheses_tested": 0,
+  "total_errors_recorded": 800,
+  "final_error_rate": 0.04,
+  "episodic_memory_size": 800,
+  "rule_fire_count": 11,
+  "rule_fire_by_desc": {
+    "cell 1 turned green": 11
+  },
+  "llm_expansion_responses": [
+    {
+      "step": 99,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 549,
+      "raw": {
+        "type": "none",
+        "reason": "The specific statistical tests for sequential, context, or spatial dependencies all returned p-values suggesting randomness, indicating no clear structural memory deficit."
+      },
+      "accepted": false
+    },
+    {
+      "step": 649,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    },
+    {
+      "step": 799,
+      "raw": {
+        "raw": "",
+        "parse_error": true
+      },
+      "accepted": false
+    }
+  ]
+}
